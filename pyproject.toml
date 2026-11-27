@@ -31,6 +31,7 @@ dependencies = [
     "llmfit>=1.1",
     "textual>=8.0",
     "platformdirs>=4.12.4",
+    "httpx>=0.28.1",
 ]
 
 [project.optional-dependencies]

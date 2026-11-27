@@ -2445,6 +2445,7 @@ name = "quantpilot"
 version = "1.5.2"
 source = { editable = "." }
 dependencies = [
+    { name = "httpx" },
     { name = "huggingface-hub" },
     { name = "llmfit" },
     { name = "platformdirs", version = "4.12.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
@@ -2490,6 +2491,7 @@ dev = [
 requires-dist = [
     { name = "accelerate", marker = "extra == 'bnb'", specifier = ">=1.0" },
     { name = "bitsandbytes", marker = "extra == 'bnb'", specifier = ">=0.45" },
+    { name = "httpx", specifier = ">=0.28.1" },
     { name = "huggingface-hub", specifier = ">=1.0" },
     { name = "llmcompressor", marker = "extra == 'awq'", specifier = ">=0.14" },
     { name = "llmcompressor", marker = "extra == 'gptq'", specifier = ">=0.14" },
